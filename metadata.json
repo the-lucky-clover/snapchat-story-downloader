@@ -1,0 +1,6 @@
+{
+  "name": "Snapchat Story Downloader",
+  "description": "An elegant, lightweight tool to view and download public Snapchat stories by username.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
